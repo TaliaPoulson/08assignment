@@ -1,0 +1,22 @@
+/* css/large.css */
+
+@media only screen and (min-width: 60rem) {
+
+    main {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    .gridView {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .listView .posterCard {
+        grid-template-columns: 220px 1fr;
+    }
+
+}

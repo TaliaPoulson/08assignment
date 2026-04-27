@@ -1,0 +1,13 @@
+/* css/medium.css */
+
+@media only screen and (min-width: 35rem) {
+
+    .gridView {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .listView .posterCard {
+        grid-template-columns: 180px 1fr;
+    }
+
+}

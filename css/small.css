@@ -1,0 +1,172 @@
+/* css/small.css */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    min-height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.audiowide-regular {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.coda-regular {
+    font-family: "Coda", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.coda-extrabold {
+    font-family: "Coda", system-ui;
+    font-weight: 800;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Coda", system-ui;
+    font-weight: 400;
+    background-color: #2A3E58;
+    color: white;
+}
+
+header {
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+    background-color: #071726;
+    border-bottom: 4px solid #416D8B;
+}
+
+h1 {
+    margin: 0;
+    color: #f7c948;
+    font-family: "Audiowide", sans-serif;
+}
+
+header p {
+    margin: .5rem 0 1rem 0;
+    font-family: "Coda", system-ui;
+    font-weight: 400;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: .75rem;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .6rem .9rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #416D8B;
+    color: #ffffff;
+    font-family: "Coda", system-ui;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f7c948;
+    color: #071726;
+}
+
+.activeButton {
+    background-color: #f7c948;
+    color: #071726;
+}
+
+button img {
+    width: 22px;
+    height: 22px;
+}
+
+main {
+    flex: 1;
+    padding: 1rem;
+}
+
+.gridView {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.listView {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.posterCard {
+    background-color: #071726;
+    color: #f7c948;
+    border: 3px solid #416D8B;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.posterCard:hover {
+    border-color: #f7c948;
+}
+
+.posterCard img {
+    width: 100%;
+    display: block;
+}
+
+.posterWords {
+    padding: .8rem;
+}
+
+.posterWords h2 {
+    margin: 0 0 .5rem 0;
+    font-size: 1.1rem;
+    font-family: "Coda", system-ui;
+    font-weight: 800;
+}
+
+.posterWords p {
+    margin: .25rem 0;
+    font-family: "Coda", system-ui;
+    font-weight: 400;
+}
+
+.listView .posterCard {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+}
+
+.listView .posterCard img {
+    height: 100%;
+    object-fit: cover;
+}
+
+footer {
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+    background-color: #071726;
+    border-top: 4px solid #416D8B;
+    color: white;
+    font-family: "Coda", system-ui;
+    font-weight: 400;
+    margin-top: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
